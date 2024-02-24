@@ -1,7 +1,6 @@
-Welcome to the QKeyMapper wiki!
+# Welcome to the QKeyMapper wiki!
 
-* 原始组合键支持的按键列表参考下面页面：  
-[CombinationSupportKeys](https://github.com/Zalafina/QKeyMapper/wiki/CombinationSupportKeys)
-
-* v1.3.6 Build 20240223 按键名称更改列表参考下面页面：  
-[KeyNameChanged.txt](https://github.com/Zalafina/QKeyMapper/wiki/KeyNameChanged)
+* ### 原始组合键支持的按键列表参考下面页面：  
+   [CombinationSupportKeys](https://github.com/Zalafina/QKeyMapper/wiki/CombinationSupportKeys)
+* ### v1.3.6 Build 20240223 按键名称更改列表参考下面页面：  
+   [KeyNameChanged.txt](https://github.com/Zalafina/QKeyMapper/wiki/KeyNameChanged)
