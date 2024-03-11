@@ -8,3 +8,4 @@
 // 加入"服务"管理工具图片
 * 通过上面方法Parsec Client端PC上可以通过QKeyMapper来使用键盘映射为虚拟游戏手柄来加入Parsec Host端的游戏，这样通过Parsec联机时Client端和Host端都使用键盘操作也能达到多个游戏手柄联机游戏的效果。    
 // Parsec 游戏手柄选择图片
+* 对于Parsec Host端，正常情况下Host端应该不需要保持Parsec窗口一直在前台显示，所以通常情况应该不受影响。如果确实需要的话，有Github issue上描述说Host端也可以按照这种方式操作([问题链接](https://github.com/microsoft/PowerToys/issues/9138))。在不需要管理员模式运行游戏和软件的前提下可以谨慎的尝试，先停止 pservice.exe后再运行 parsecd.exe 窗口显示进程，等待Parsec窗口启动后再启动 pservice.exe 服务。
