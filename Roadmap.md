@@ -4,4 +4,6 @@
 
 * #### 实体手柄摇杆完全映射到虚拟手柄摇杆的功能
 
+* #### Mouse2Joy功能的Hold和Direct控制按键可以使能锁定，禁用连发。
+
 * #### Mouse2Joy功能的Hold和Direct控制按键是否可以对Joy2vJoy也同样生效。
